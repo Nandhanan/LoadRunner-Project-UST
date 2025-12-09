@@ -1,0 +1,13 @@
+[t19]
+FileName1=t19.htm
+URL1=https://demowebshop.tricentis.com/
+Total=2
+RequestHeaderFile=t19_RequestHeader.txt
+RequestBodyFile=NONE
+ResponseHeaderFile=t19_ResponseHeader.txt
+ContentType=text/html
+SnapshotXmlFile=snapshot_19.xml
+FileName2=t19_0000172_build-your-own-cheap-computer_32.jpg
+URL2=https://demowebshop.tricentis.com/content/images/thumbs/0000172_build-your-own-cheap-computer_32.jpeg
+[ProtocolInfo]
+ProtocolId=QTWeb

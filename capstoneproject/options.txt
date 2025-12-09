@@ -1,0 +1,9 @@
+-+
+-DCCI
+-D_IDA_XL
+-DWINNT
+-IC:\Users\Administrator\Documents\VuGen\Scripts\capstoneproject
+-IC:\Program Files (x86)\Micro Focus\LoadRunner\include
+-ec:\users\administrator\documents\vugen\scripts\capstoneproject\\logfile.log
+c:\users\administrator\documents\vugen\scripts\capstoneproject\\combined_capstoneproject.c
+c:\users\administrator\documents\vugen\scripts\capstoneproject\\pre_cci.c

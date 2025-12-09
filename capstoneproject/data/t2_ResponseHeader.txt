@@ -1,0 +1,13 @@
+HTTP/1.1 200 OK
+Content-Length: 5732
+Content-Type: text/html; charset=utf-8
+Date: Tue, 09 Dec 2025 08:55:36 GMT
+Server: Microsoft-IIS/10.0
+Cache-Control: private
+Content-Encoding: gzip
+Set-Cookie: Nop.customer=d1f76647-064d-4786-9752-ddb0460b79e6; expires=Wed, 09-Dec-2026 08:55:36 GMT; path=/; HttpOnly
+Vary: Accept-Encoding
+X-AspNetMvc-Version: 5.2
+X-AspNet-Version: 4.0.30319
+X-Powered-By: ASP.NET
+

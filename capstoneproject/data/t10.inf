@@ -1,0 +1,13 @@
+[t10]
+FileName1=t10.htm
+URL1=https://demowebshop.tricentis.com/cart
+Total=2
+RequestHeaderFile=t10_RequestHeader.txt
+RequestBodyFile=NONE
+ResponseHeaderFile=t10_ResponseHeader.txt
+ContentType=text/html
+SnapshotXmlFile=snapshot_10.xml
+FileName2=t10_0000130_computing-and-internet_80.jpg
+URL2=https://demowebshop.tricentis.com/content/images/thumbs/0000130_computing-and-internet_80.jpeg
+[ProtocolInfo]
+ProtocolId=QTWeb

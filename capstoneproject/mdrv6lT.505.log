@@ -1,0 +1,29 @@
+Start auto log messages stack - Iteration 1.	[MsgId: MMSG-10545]
+Buyitem.c(114): Resource "https://demowebshop.tricentis.com/Scripts/jquery-migrate-1.2.1.min.js" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Buyitem.c(114): Resource "https://demowebshop.tricentis.com/Scripts/public.common.js" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Buyitem.c(114): Resource "https://demowebshop.tricentis.com/Scripts/public.ajaxcart.js" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Buyitem.c(114): Resource "https://demowebshop.tricentis.com/Themes/DefaultClean/Content/images/logo.png" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Buyitem.c(114): Error -35048: No match found for the requested parameter "ZipPostalCode". Check whether the tag with specific attributes exists in the response data  	[MsgId: MERR-35048]
+Buyitem.c(114): Error -35049: No match found for the requested parameter "checkout". Check whether the requested regular expression exists in the response data  	[MsgId: MERR-35049]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 7.	[MsgId: MMSG-10545]
+Buyitem.c(172): Resource "https://demowebshop.tricentis.com/Scripts/jquery-migrate-1.2.1.min.js" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Buyitem.c(172): Resource "https://demowebshop.tricentis.com/Scripts/public.common.js" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Buyitem.c(172): Resource "https://demowebshop.tricentis.com/Scripts/public.ajaxcart.js" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Buyitem.c(172): Resource "https://demowebshop.tricentis.com/Themes/DefaultClean/Content/images/logo.png" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Buyitem.c(172): Error -35049: No match found for the requested parameter "billing_address_id". Check whether the requested regular expression exists in the response data  	[MsgId: MERR-35049]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 4.	[MsgId: MMSG-10545]
+Buyitem.c(114): Resource "https://demowebshop.tricentis.com/Scripts/jquery-migrate-1.2.1.min.js" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Buyitem.c(114): Resource "https://demowebshop.tricentis.com/Scripts/public.common.js" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Buyitem.c(114): Resource "https://demowebshop.tricentis.com/Scripts/public.ajaxcart.js" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Buyitem.c(114): Resource "https://demowebshop.tricentis.com/Themes/DefaultClean/Content/images/logo.png" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Buyitem.c(114): Error -35048: No match found for the requested parameter "ZipPostalCode". Check whether the tag with specific attributes exists in the response data  	[MsgId: MERR-35048]
+Buyitem.c(114): Error -35049: No match found for the requested parameter "checkout". Check whether the requested regular expression exists in the response data  	[MsgId: MERR-35049]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+

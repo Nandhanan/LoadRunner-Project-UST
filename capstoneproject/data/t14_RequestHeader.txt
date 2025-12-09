@@ -1,0 +1,20 @@
+POST /checkout/OpcSaveShipping/ HTTP/1.1
+Host: demowebshop.tricentis.com
+Connection: keep-alive
+Content-Length: 485
+sec-ch-ua: "Google Chrome";v="113", "Chromium";v="113", "Not-A.Brand";v="24"
+Accept: */*
+Content-Type: application/x-www-form-urlencoded; charset=UTF-8
+X-Requested-With: XMLHttpRequest
+sec-ch-ua-mobile: ?0
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Safari/537.36
+sec-ch-ua-platform: "Windows"
+Origin: https://demowebshop.tricentis.com
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://demowebshop.tricentis.com/onepagecheckout
+Accept-Encoding: gzip, deflate, br
+Accept-Language: en-US,en;q=0.9
+Cookie: ARRAffinity=aeff9384aa58dd80a06097da55d76e7a00364bf1f86c5304e8c691754ded5177; ARRAffinitySameSite=aeff9384aa58dd80a06097da55d76e7a00364bf1f86c5304e8c691754ded5177; __utma=78382081.2097511411.1765269686.1765269686.1765269686.1; __utmc=78382081; __utmz=78382081.1765269686.1.1.utmcsr=(direct)|utmccn=(direct)|utmcmd=(none); __utmt=1; NOPCOMMERCE.AUTH=E1E78EE2F8BA158F7A002A00D4954C6F3A39E2F61CBB44B3DDCD5FC7E63B5992D651901923FD145407B9057692B6D5426E0DF7EF4A22763B853A0B96EDEF272833847D70C2C33C56F2A5D6C7710EE6CF888E192FF0D61785B9D344FD128585F1B2ED9AC7C8BB38B4FA415C1DD2E1112BF5D60371799FC74F69CCE8AD80B5FEBB0D8B838A0086982E9259F0A337D5301044FF26EDC0426D8F1DCD066A6121FAE013C5C6E40A6BB5C1AE27BB79BBBAF495; Nop.customer=5b433ed3-6ca0-4bc1-8643-6420b174f25e; NopCommerce.RecentlyViewedProducts=RecentlyViewedProductIds=72; __utmb=78382081.10.10.1765269686
+

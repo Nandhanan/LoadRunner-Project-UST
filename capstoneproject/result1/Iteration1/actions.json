@@ -1,0 +1,178 @@
+[
+    {
+        "actionName": "Homepage",
+        "steps": [
+            {
+                "stepId": "STEP1",
+                "stepName": "Url: demowebshop.tricentis.com",
+                "infFile": "t1.inf",
+                "time": 1765270047010
+            }
+        ],
+        "transactions": [
+            {
+                "transactionName": "home",
+                "rawStartTime": 1765270048020,
+                "rawEndTime": 1765270049023,
+                "thinkTime": 0.0,
+                "wastedTime": 0.0
+            }
+        ]
+    },
+    {
+        "actionName": "Login",
+        "steps": [
+            {
+                "stepId": "STEP2",
+                "stepName": "Url: login",
+                "infFile": "t2.inf",
+                "time": 1765270059453
+            },
+            {
+                "stepId": "STEP3",
+                "stepName": "Submit Data: login_2",
+                "infFile": "t3.inf",
+                "time": 1765270062057
+            }
+        ],
+        "transactions": [
+            {
+                "transactionName": "Login",
+                "rawStartTime": 1765270051042,
+                "rawEndTime": 1765270063064,
+                "thinkTime": 0.0,
+                "wastedTime": 0.018834829330444337
+            }
+        ]
+    },
+    {
+        "actionName": "Buyitem",
+        "steps": [
+            {
+                "stepId": "STEP4",
+                "stepName": "Url: books",
+                "infFile": "t4.inf",
+                "time": 1765270069726
+            },
+            {
+                "stepId": "STEP5",
+                "stepName": "Custom Request: 1",
+                "infFile": "t5.inf",
+                "time": 1765270073051
+            },
+            {
+                "stepId": "STEP6",
+                "stepName": "Url: computers",
+                "infFile": "t6.inf",
+                "time": 1765270074646
+            },
+            {
+                "stepId": "STEP7",
+                "stepName": "Url: Desktops",
+                "infFile": "t7.inf",
+                "time": 1765270078305
+            },
+            {
+                "stepId": "STEP8",
+                "stepName": "Custom Request: 1_2",
+                "infFile": "t8.inf",
+                "time": 1765270080573
+            },
+            {
+                "stepId": "STEP9",
+                "stepName": "Url: build-your-cheap-own-computer",
+                "infFile": "t9.inf",
+                "time": 1765270082318
+            },
+            {
+                "stepId": "STEP10",
+                "stepName": "Url: Shopping cart (1)",
+                "infFile": "t12.inf",
+                "time": 1765270086962
+            },
+            {
+                "stepId": "STEP11",
+                "stepName": "Url: Shopping cart (1)_2",
+                "infFile": "t17.inf",
+                "time": 1765270093449
+            },
+            {
+                "stepId": "STEP12",
+                "stepName": "Submit Data: cart",
+                "infFile": "t19.inf",
+                "time": 1765270097916
+            },
+            {
+                "stepId": "STEP13",
+                "stepName": "Submit Data: OpcSaveBilling",
+                "infFile": "t20.inf",
+                "time": 1765270102332
+            },
+            {
+                "stepId": "STEP14",
+                "stepName": "Submit Data: OpcSaveShipping",
+                "infFile": "t21.inf",
+                "time": 1765270103632
+            },
+            {
+                "stepId": "STEP15",
+                "stepName": "Submit Data: OpcSavePaymentMethod",
+                "infFile": "t22.inf",
+                "time": 1765270104922
+            },
+            {
+                "stepId": "STEP16",
+                "stepName": "Custom Request: OpcSavePaymentInfo",
+                "infFile": "t23.inf",
+                "time": 1765270106228
+            },
+            {
+                "stepId": "STEP17",
+                "stepName": "Custom Request: OpcConfirmOrder",
+                "infFile": "t24.inf",
+                "time": 1765270109604
+            },
+            {
+                "stepId": "STEP18",
+                "stepName": "Url: completed",
+                "infFile": "t25.inf",
+                "time": 1765270110977
+            },
+            {
+                "stepId": "STEP19",
+                "stepName": "Url: Tricentis Demo Web Shop",
+                "infFile": "t26.inf",
+                "time": 1765270113583
+            }
+        ],
+        "transactions": [
+            {
+                "transactionName": "buy",
+                "rawStartTime": 1765270065080,
+                "rawEndTime": 1765270114598,
+                "thinkTime": 0.0,
+                "wastedTime": 0.11646413803100586
+            }
+        ]
+    },
+    {
+        "actionName": "Logout",
+        "steps": [
+            {
+                "stepId": "STEP20",
+                "stepName": "Url: logout",
+                "infFile": "t27.inf",
+                "time": 1765270120432
+            }
+        ],
+        "transactions": [
+            {
+                "transactionName": "logout",
+                "rawStartTime": 1765270116617,
+                "rawEndTime": 1765270121443,
+                "thinkTime": 0.0,
+                "wastedTime": 0.006264448165893555
+            }
+        ]
+    }
+]

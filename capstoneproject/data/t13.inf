@@ -1,0 +1,15 @@
+[t13]
+FileName1=t13.json
+URL1=https://demowebshop.tricentis.com/checkout/OpcSaveBilling/
+Total=3
+RequestHeaderFile=t13_RequestHeader.txt
+RequestBodyFile=t13_RequestBody.txt
+ResponseHeaderFile=t13_ResponseHeader.txt
+ContentType=application/json
+SnapshotXmlFile=snapshot_13.xml
+FileName2=t13_arrow-up.png
+URL2=https://demowebshop.tricentis.com/Themes/DefaultClean/Content/images/arrow-up.png
+FileName3=t13_ajax_loader_small.gif
+URL3=https://demowebshop.tricentis.com/Themes/DefaultClean/Content/images/ajax_loader_small.gif
+[ProtocolInfo]
+ProtocolId=QTWeb

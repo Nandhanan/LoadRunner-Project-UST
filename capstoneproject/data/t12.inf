@@ -1,0 +1,15 @@
+[t12]
+FileName1=t12.htm
+URL1=https://demowebshop.tricentis.com/onepagecheckout
+Total=3
+RequestHeaderFile=t12_RequestHeader.txt
+RequestBodyFile=NONE
+ResponseHeaderFile=t12_ResponseHeader.txt
+ContentType=text/html
+SnapshotXmlFile=snapshot_12.xml
+FileName2=t12_public.onepagecheckout.html
+URL2=https://demowebshop.tricentis.com/Scripts/public.onepagecheckout.js
+FileName3=t12_public.accordion.html
+URL3=https://demowebshop.tricentis.com/Scripts/public.accordion.js
+[ProtocolInfo]
+ProtocolId=QTWeb

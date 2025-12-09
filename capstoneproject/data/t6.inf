@@ -1,0 +1,17 @@
+[t6]
+FileName1=t6.htm
+URL1=https://demowebshop.tricentis.com/computers
+Total=4
+RequestHeaderFile=t6_RequestHeader.txt
+RequestBodyFile=NONE
+ResponseHeaderFile=t6_ResponseHeader.txt
+ContentType=text/html
+SnapshotXmlFile=snapshot_6.xml
+FileName2=t6_0000232_notebooks_125.png
+URL2=https://demowebshop.tricentis.com/content/images/thumbs/0000232_notebooks_125.png
+FileName3=t6_0000003_desktops_125.jpg
+URL3=https://demowebshop.tricentis.com/content/images/thumbs/0000003_desktops_125.jpg
+FileName4=t6_0000005_accessories_125.jpg
+URL4=https://demowebshop.tricentis.com/content/images/thumbs/0000005_accessories_125.jpg
+[ProtocolInfo]
+ProtocolId=QTWeb
